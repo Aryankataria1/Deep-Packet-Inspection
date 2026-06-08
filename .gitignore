@@ -1,0 +1,26 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+dpi_engine
+dpi_simple
+
+# Build directories
+build/
+cmake-build-*/
+
+# Generated/output PCAP files
+output.pcap
+output_blocked.pcap
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
